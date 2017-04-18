@@ -11,6 +11,13 @@ creative commons license - also sent out by instructor - for images and other cr
 *instructor searches for cc-lic and license aggregates on google, goes over results*
 
 choose a license posted by instructor
+Discuss Elon Musk and Tesla patents
+Watch Elon Musk interview
+Elon Musk Discussion:
+-Not from open-source society
+-Elon and OpenSource came to age at the same time
+-opening patents may allow growth required to bring down cost to scale up his industry.
+-altrusim v. opening the field.
 
 
 
