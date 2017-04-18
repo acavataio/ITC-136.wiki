@@ -9,7 +9,7 @@ This is the documentation on my first in-class Ubuntu install on a VM:
 
 ![](https://github.com/acavataio/ITC-136/blob/master/doc3.png)  
 
-![](https://github.com/acavataio/ITC-136/doc4.png)  
+![](https://github.com/acavataio/ITC-136/blob/master/doc4.png)  
 
 ![](https://github.com/acavataio/ITC-136/blob/master/doc5.png)  
 
