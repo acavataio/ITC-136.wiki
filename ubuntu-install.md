@@ -1,3 +1,15 @@
+
+
+
+
+
+\
+
+
+
+
+
+
 This is the documentation on my first in-class Ubuntu install on a VM:
 1. install ubuntu from [releases](http://releases.ubuntu.com/16.04/).  
   
@@ -14,6 +26,8 @@ This is the documentation on my first in-class Ubuntu install on a VM:
 ![](http://github.com/acavataio/ITC-136/blob/master/doc5.png)  
 
 ![](http://github.com/acavataio/ITC-136/blob/master/doc6.png)  
+
+
   
 3. remove iso and restart VM.  
 
