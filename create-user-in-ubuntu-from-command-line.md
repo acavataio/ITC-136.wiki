@@ -1,7 +1,7 @@
 Use the adduser command to add a new user to system.
 adduser username  
 
-(https://github.com/acavataio/ITC-136/blob/master/Pic1.png)  
+![](https://github.com/acavataio/ITC-136/blob/master/Pic1.png)
 
 Set and confirm the new user's password at the prompt. A strong password is highly recommended!
 
