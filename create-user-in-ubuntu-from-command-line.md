@@ -16,7 +16,7 @@ Follow the prompts to set the new user's information. It is fine to accept the d
   
 Use the usermod command to add the user to the sudo group.    
   
-![](https://github.com/acavataio/ITC-136/blob/master/Pic1.png)  
+![](https://github.com/acavataio/ITC-136/blob/master/Pic3.png)  
   
 usermod -aG sudo username  
 By default, on Ubuntu, members of the sudo group have sudo privileges.  
