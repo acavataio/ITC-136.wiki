@@ -40,9 +40,9 @@ passwd: password updated successfully
   
 ![](https://github.com/acavataio/ITC-136/blob/master/images/pic2.png)  
   
-**Follow the prompts to set the new user's information. It is fine to accept the defaults to leave all of this information blank.  **  
+**Follow the prompts to set the new user's information. It is fine to accept the defaults to leave all of this information blank.**  
   
-**Use the usermod command to add the user to the sudo group.    **  
+**Use the usermod command to add the user to the sudo group.**  
     
 ![](https://github.com/acavataio/ITC-136/blob/master/images/pic3.png)  
   
@@ -57,7 +57,7 @@ usermod -aG sudo username
   
 su - username  
     
-**As the new user, verify that you can use sudo by prepending "sudo" to the command that you want to run with superuser privileges.**  
+**As the new user, verify that you can use sudo by prepending "sudo" to the command that you want to run with superuser privileges.**    
     
 sudo command_to_run    
 _For example, you can list the contents of the /root directory, which is normally only accessible to the root user._      
