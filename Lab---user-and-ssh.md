@@ -30,7 +30,7 @@ adduser username
    
 ![](https://github.com/acavataio/ITC-136/blob/master/images/Pic1.png)    
     
-**Set and confirm the new user's password at the prompt**. _A strong password is highly recommended!  _  
+**Set and confirm the new user's password at the prompt.** _A strong password is highly recommended!  _  
     
 Set password prompts:   
 Enter new UNIX password:  
