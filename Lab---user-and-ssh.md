@@ -68,7 +68,7 @@ sudo ls -la /root
 **The first time you use sudo in a session, you will be prompted for the password of the user account. Enter the password to proceed.  **  
   
 **Third, check to see the IP of the machine you are currently logged into:**  
-ifconfig  
+/sbin/ifconfig  
   
 **Fourth, Connect to the remote machine via SSH:**  
 _from the command line_  
@@ -76,7 +76,7 @@ ssh (username)@(ipaddress of remote)
 _from putty_  
   
 **Fifth, check IP of the machine that you are logged into to verify.**  
-ifconfig  
+/sbin/ifconfig  
   
 **For example, here is a screenshot of me connecting to SSH on Joe's computer:**  
 ![](https://github.com/acavataio/ITC-136/blob/master/images/user1%20from%20joe.png)     
