@@ -48,16 +48,16 @@ passwd: password updated successfully
   
 usermod -aG sudo username  
   
-**By default, on Ubuntu, members of the sudo group have sudo privileges.  **  
+**By default, on Ubuntu, members of the sudo group have sudo privileges.**  
     
-**Test sudo access on new user account  **   
+**Test sudo access on new user account**   
 **Use the su command to switch to the new user account.**      
     
 ![](https://github.com/acavataio/ITC-136/blob/master/images/pic4.png)    
   
 su - username  
     
-**As the new user, verify that you can use sudo by prepending "sudo" to the command that you want to run with superuser privileges.  **  
+**As the new user, verify that you can use sudo by prepending "sudo" to the command that you want to run with superuser privileges.**  
     
 sudo command_to_run    
 _For example, you can list the contents of the /root directory, which is normally only accessible to the root user._      
@@ -66,7 +66,7 @@ _For example, you can list the contents of the /root directory, which is normall
   
 sudo ls -la /root  
   
-**The first time you use sudo in a session, you will be prompted for the password of the user account. Enter the password to proceed.  **  
+**The first time you use sudo in a session, you will be prompted for the password of the user account. Enter the password to proceed.**  
   
 **Third, check to see the IP of the machine you are currently logged into:**  
 /sbin/ifconfig  
