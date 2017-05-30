@@ -1,0 +1,2 @@
+to make the script executable as a command, as root, put in the path (as root: copy to /usr/local/bin).
+to make your .desktop file show up as an icon in unity, copy it (as root) to /usr/share/applications.
