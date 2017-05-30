@@ -9,24 +9,27 @@ Security - spectrum of levels and toughness - mostly involving how people access
 -do work within environment once run - (needs no info from user)
 
 3. Conditionals:  
--book covers "if" statements
-if [test]; than [command] 
-else [command] 
-fi
+        -book covers "if" statements
+     if [test]; than [command] 
+     else [command] 
+     fi
 
 -elif (else if)
 
-if [test]; than 
-elif [test2]; than [command]
-elif [test3]; than [command]
-else [command]
-fi
+      if [test]; than 
+      elif [test2]; than [command]
+      elif [test3]; than [command]
+      else [command]
+      fi
 
 4. "for" loop
--for (x) in (x); do (x)
+  -for (x) in (x); do (x)
 
-for (user) in $(cat /etc/passwd/); do usermod -l $user
-done
+   for (user) in $(cat /etc/passwd/); do usermod -l $user
+   done
 
-for log in $(ls /var/msg); mv $log $log.bak
-done
+   for log in $(ls /var/msg); mv $log $log.bak
+   done
+
+5. Working with VM - 
+-copying code to github
