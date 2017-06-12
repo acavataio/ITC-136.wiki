@@ -6,10 +6,12 @@
 ``cd``      (change directory) navaigation  
 ``date``    (time) when  
 
+---------------------
 * OS (Operating System)
 ---------------------
 An operating system, or OS, supplies all the very essential characteristics of a pc, at least from a software perspective. An OS offers the essential tools that defines the user interface standards, and enables one to make use of the computer’s hardware.
 
+---------
 * OS Kernel
 ---------
 An OS kernel is a software element that’s responsible for handling various low level options that come with the computer.
@@ -40,6 +42,7 @@ Utility programs
 Libraries
 Utility programs
 
+---------------
 * User interfaces
 ---------------
 
@@ -89,7 +92,7 @@ Mac OS X, a commercial Unix-based OS that use elements from both X and the deskt
 
 Server Programs Historically, Unix and Linux have been popular as server OSs- organizations use them to run web servers, email servers, file servers, and so on. Linux runs the same popular server programs as do commercial Unix versions and the open source BSDs.
 
-
+---------------------------
 * User Productivity programs:
 --------------------------- 
 Linux runs the same software as do other Unix-like OSs.
@@ -114,8 +117,9 @@ OS X includes an implementation of X that runs under Aqua. This makes the transf
 
 Apple makes OS X available for its own computers. Its license terms forbid installation on non-Apple hardware and, putting aside licensing issues, installing OS X on non-Apple hardware is a nontrivial undertaking.
 
+-----------
 * Licensing
----------
+-----------
 Linux is an open source OS (Some Linux variants though, are sold, along with service contracts.)
 think rent a spoon, all you can eat but, you rent the utensils at a premium.
 
@@ -125,15 +129,17 @@ Open source software gives you greater control over your computer than does prop
 Windows is a proprietary commercial OS
 Proprietary software may be preferable if you work for an organization that’s comfortable only with the idea of software that’s sold in a more traditional way.
 
+-------
 * Costs
------
+-------
 Many Linux varieties are available free of charge, and so they are appealing if you’re trying to cut costs.
 
 The expertise needed to install and maintain a Linux installation is likely to be greater, and therefore more expensive
 Different studies on the issue of total cost of ownership of Linux vs. Windows have gone both ways, but most tend to favor Linux.
 
+------------------------
 * Hardware compatibility
-----------------------
+------------------------
 Most hardware components require OS support, usually in the form of drivers. Most hardware manufacturers provide Windows drivers for their devices, or they work with Microsoft to ensure that Windows includes appropriate drivers.
 
 Some manufacturers provide Linux drivers, too, for the most part the Linux community as a whole must supply the necessary drivers. This means that Linux drivers may take a few weeks or even months to appear after a device becomes available.
@@ -142,25 +148,29 @@ Linux developers tend to maintain drivers for old hardware for much longer than 
 
 Linux also tends to be less resource-intensive, so you can be productive on older hardware when using Linux.
 
+------------------------
 * Software Availability
----------------------
+------------------------
 Some popular desktop applications, such as Microsoft Office, are available on Windows but not on Linux. Although Linux alternatives, such as Apache OpenOffice.org or LibreOffice, are available, they haven’t caught on in the public’s mind.
 
 Popular server programs, such as the Apache web server, were developed first for Linux or Unix. Although many such servers are available for Windows, they run more efficiently on Linux.
 
+-----------------
 * User interfaces
----------------
+-----------------
 Like OS X, Windows uses its own unique user interface. This fact contributes to poor inter-OS portability.
 
 Interfaces Like OS X, Windows uses its own unique user interface. This fact contributes to poor inter-OS portability.
 
 X Window System implementations for Windows are available, as are tools for running Windows programs in Linux.) Some users prefer the Windows user interface to any Linux desktop environment, but others prefer a Linux desktop environment.
 
+-----------------
 * Configurability
----------------
+-----------------
 Linux is much more configurable OS than Windows. Although both OSs provide the means to run specific programs at startup, change user interface themes, and so on, Linux’s open source nature means that you can tweak any detail that you wish.
 
+----------
 * Security
---------
+----------
 
 Many of the threats to Windows come from viruses, which by and large target Windows and its huge installed user base.
